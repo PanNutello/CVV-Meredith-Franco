@@ -1,12 +1,12 @@
-# 💻 Meredith Franco | Web Developer & Digital Strategist
+# Meredith Franco | Web Developer & Digital Strategist
 
-## 👋 Hello and Welcome to My Space
+## Hello and Welcome to My Space
 
 I'm **Meredith Franco**, a **Computer Systems Engineering** student (5th semester). I am passionate about transforming ideas into functional and attractive digital solutions, focusing on user experience and implementing sales systems.
 
 I am currently applying my knowledge to an exciting international entrepreneurial project.
 
-## 🛠️ Key Skills
+## Key Skills
 
 ### Development & Technology
 <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
@@ -21,7 +21,7 @@ I am currently applying my knowledge to an exciting international entrepreneuria
 -   **Adaptability** and Proactivity
 
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### Tattœ kafe | E-commerce Platform Development
 Laun project for a coffe brand targeting international distribution
@@ -30,7 +30,7 @@ Laun project for a coffe brand targeting international distribution
 -   **Technologies:** **WordPress** (e-commerce focus), **secure payment plugins**, and **SSL**.
 -   **Objective:** Creation of an informative landing page with an integrated sales system for card payments.
 
-## 🎧 Focused Flow: Music That Powers My Code.
+## Focused Flow: Music That Powers My Code.
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=v1al5dh5dhxf3tf8jeto6u65w&redirect=true">
